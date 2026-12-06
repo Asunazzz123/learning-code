@@ -2,35 +2,33 @@
 #include<vector>
 #include<queue>
 
-struct graph_TbENode{
-    int adjvex;
-    graph_TbENode* nextarc = nullptr;
+struct TbVNode;
+
+struct TbENode{
+    TbVNode* adjvex;
+    TbENode* nextarc = nullptr;
 };
 
 
-struct graph_TbPNode{
+struct TbVNode{
     int data;
-    graph_TbENode* firstarc = nullptr;
+    TbENode* firstarc = nullptr;
 };
 
 
 
 struct ALGraph{
-    std::vector<graph_TbPNode> HNode;
+    std::vector<TbVNode> HNode;
 };
 
 
-void _visit(graph_TbPNode* p){
+void _visit(TbVNode* p){
     std::cout << p->data << std::endl;
 }
 
-void BFS(graph_TbPNode* p){
-    _visit(p);
-    std::queue<int> Layer;
-    graph_TbENode* tmp = p->firstarc;
-    while (tmp -> nextarc != nullptr){
-        Layer.push(tmp->adjvex);
-    }
+void BFS(TbVNode* p){
+
+
 }
 
 
