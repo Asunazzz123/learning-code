@@ -1,9 +1,9 @@
-#include "../include/gemm_cuda.h"
+#include "../include/gemm_cuda.cuh"
 
 using namespace nvcuda;
 
 /*
-    @brief  
+    @brief
     分线程计算不同组的矩阵乘法
 
 
@@ -23,9 +23,9 @@ __global__ void kernel(
     constexpr int Bc = 128;
     constexpr int Bk = 128;
     constexpr int thread_per_dim = 16;
-    
 
-    const 
+
+    const
 }
 
 
