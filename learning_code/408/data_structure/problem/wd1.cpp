@@ -14,7 +14,7 @@ int abs(int a){
 }
 
 
-er
+
 int balanced_height(BiTNode* r){
     if (r == nullptr){
         return 0;

@@ -17,9 +17,9 @@ bool isBST(const std::vector<int>& T, int n){
 
 
 bool isBST_2(const std::vector<int>& T, int n,
-             int low, int high) {
+            int low, int high) {
     if (n >= T.size() || T[n] == -1)
-        return true; 
+        return true;
 
     if (T[n] <= low || T[n] >= high)
         return false;
