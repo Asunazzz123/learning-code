@@ -23,9 +23,11 @@ __global__ void kernel(
     constexpr int Bc = 128;
     constexpr int Bk = 128;
     constexpr int thread_per_dim = 16;
-    
-
-    const 
+                
+    constexpr int tile_cor = Bc / thread_per_dim;
+    constexpr int tile_row = Br / thread_per_dim;
+    // 矩阵沿着tile方向分组
+    constexpr int GROUP_M =  
 }
 
 
