@@ -14,7 +14,7 @@ struct node{
 };
 
 
-int solve(node* root, int k, std::vector<int> keys){
+int solve(node* root, int k, std::vector<int> &keys){
     keys.clear();
     int min_diff = std::numeric_limits<int>::max();
     while (root != nullptr){
