@@ -36,7 +36,7 @@ void DFS(TbVNode* p){
     for (int i = 0; i < lsize; i++){
         TbVNode* next= Layer.front();
         Layer.pop();
-        BFS(next);
+        DFS(next);
     }
 
 }
